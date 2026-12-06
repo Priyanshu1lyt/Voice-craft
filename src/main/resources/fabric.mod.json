@@ -3,9 +3,17 @@
   "id": "voicecraft_ai",
   "version": "${version}",
   "name": "VoiceCraft AI",
-  "description": "Voice-controlled Minecraft assistant.",
-  "authors": ["Nebrion Verse,NotHeartYT,praveen_god_67"],
+  "description": "Voice-controlled Minecraft assistant. Hold a key, speak, and the mod builds and sends the right command. Client-side, offline speech recognition.",
+  "authors": ["Nebrion Verse"],
+  "license": "MIT",
   "environment": "client",
-  "entrypoints": { "client": ["com.nebrionverse.voicecraft.VoiceCraftClient"] },
-  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+  "entrypoints": {
+    "client": ["com.nebrionverse.voicecraftai.VoiceCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
 }
